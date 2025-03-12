@@ -10,7 +10,7 @@ Alerts should ring
 
     ```bash
     curl -s http://<IP>/rest/rec/module/info | jq '.moduleState'
-    RecorderStreaming
+    RecorderStreaming | Idle
     ```
 
 2. You can reboot the module using the follwoing
