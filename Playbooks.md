@@ -9,6 +9,12 @@ Alerts should ring
 1. ping the module for it's state
 
   ```bash
-  curl -s http://169.254.61.199/rest/rec/module/info | jq '.moduleState'
+  curl -s http://<IP>/rest/rec/module/info | jq '.moduleState'
   RecorderStreaming
   ```
+
+2. You can reboot the module using the follwoing
+
+   ```bash
+   curl -X PUT http://<IP>/rest/rec/reboot
+   ```
